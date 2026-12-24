@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Tìm hiểu cách MachEQ xử lý âm thanh, sử dụng quyền Android, gửi dữ liệu chẩn đoán và cách bạn quản lý dữ liệu của mình.">
-  <title>Chính sách quyền riêng tư · MachEQ</title>
+  <meta name="description" content="Learn how MachEQ processes audio, uses Android permissions, and sends diagnostic data, and how you can manage your data.">
+  <title>Privacy Policy · MachEQ</title>
   <style>
     :root { color-scheme: dark; --sky: #99ecff; --rim: #bed2e833; }
     body {
@@ -41,55 +41,55 @@
         </svg>
         MachEQ
       </div>
-      <h1>Chính sách quyền riêng tư</h1>
-      <small>Cập nhật ngày <time datetime="2026-12-24">24 tháng 12 năm 2026</time></small>
-      <p class="summary">MachEQ xử lý âm thanh ngay trên thiết bị Android của bạn. Ứng dụng không mở micrô, lưu bản ghi hay gửi âm thanh đến máy chủ. MachEQ sử dụng Firebase của Google để thống kê cách dùng tính năng và tự động báo cáo sự cố.</p>
+      <h1>Privacy Policy</h1>
+      <small>Last updated on <time datetime="2026-12-24">December 24, 2026</time></small>
+      <p class="summary">MachEQ processes audio on your Android device. It does not access your microphone, save recordings, or send audio to a server. MachEQ uses Google’s Firebase services to measure feature usage and automatically report crashes.</p>
     </header>
 
     <section>
-      <h2>Âm thanh và quyền ghi âm</h2>
-      <p>MachEQ điều chỉnh âm thanh và âm lượng của các phiên phát nhạc. Để hiển thị phổ âm thanh và hiệu ứng hình ảnh, Android yêu cầu quyền ghi âm. MachEQ dùng quyền này để phân tích tín hiệu đang phát trong thời gian thực.</p>
-      <p>Khi bạn bật EQ toàn hệ thống hoặc chế độ dự phòng tự động, MachEQ có thể phân tích âm thanh đầu ra tổng hợp của nhiều ứng dụng nếu không lấy được tín hiệu riêng từ trình phát. Bạn có thể từ chối quyền ghi âm và vẫn dùng bộ chỉnh âm.</p>
+      <h2>Audio and recording permission</h2>
+      <p>MachEQ adjusts the sound and volume of music playback sessions. Android requires audio recording permission to display the audio spectrum and visual effects. MachEQ uses this permission to analyze audio as it plays.</p>
+      <p>If you enable system-wide EQ or Auto Fallback and MachEQ cannot access an individual player’s audio signal, it may analyze the combined audio output of multiple apps. You can still use the equalizer if you deny recording permission.</p>
     </section>
 
     <section>
-      <h2>Các quyền và tính năng tùy chọn</h2>
+      <h2>Optional permissions and features</h2>
       <ul>
-        <li><strong>Thiết bị Bluetooth.</strong> MachEQ có thể đọc tên, địa chỉ thiết bị và bộ mã hóa âm thanh để nhận diện tai nghe, hiển thị thông tin kết nối và áp dụng cấu hình âm thanh bạn đã gán.</li>
-        <li><strong>Trình phát và quyền truy cập thông báo.</strong> MachEQ dùng tên ứng dụng, mã gói và thông tin phiên phát để nhận diện trình phát và áp dụng quy tắc riêng. Khi được cấp quyền truy cập thông báo, ứng dụng có thể xem các phiên đa phương tiện đang hoạt động, nhận biết khi đổi bài qua mã hoặc tên bài hát và điều khiển phát nhạc.</li>
-        <li><strong>Hoạt động nền.</strong> MachEQ có thể chạy dịch vụ nền có thông báo để duy trì EQ và khởi động lại tính năng theo dõi trình phát sau khi thiết bị khởi động. Quyền hiển thị thông báo điều khiển tách biệt với quyền truy cập thông báo của các ứng dụng khác.</li>
-        <li><strong>Quyền nâng cao.</strong> Nếu bạn cấp quyền DUMP hoặc cho phép sử dụng Shizuku, MachEQ có thể đọc trạng thái âm thanh hệ thống để tìm các phiên phát mà trình phát không công bố. Theo lựa chọn của bạn, Shizuku còn có thể giúp cấp quyền điều khiển bằng cách nhấn giữ phím âm lượng hoặc thay đổi đồng bộ âm lượng Bluetooth.</li>
+        <li><strong>Bluetooth devices.</strong> MachEQ may read the device name, Bluetooth address, and audio codec to identify your headphones, display connection details, and apply the preset you assigned.</li>
+        <li><strong>Media players and notification access.</strong> MachEQ uses app names, package names, and playback session details to identify players and apply rules for each one. If you grant notification access, MachEQ can see active media sessions, detect track changes using track IDs or titles, and control playback.</li>
+        <li><strong>Background activity.</strong> MachEQ can run a foreground service with a notification to keep the equalizer active while you use other apps. It can also resume player tracking after your device restarts. Permission to display playback controls in a notification is separate from permission to access other apps’ notifications.</li>
+        <li><strong>Advanced permissions.</strong> If you grant the DUMP permission or authorize Shizuku, MachEQ can read the system’s audio status to find playback sessions that players do not announce. If you choose, Shizuku can also grant MachEQ permission to respond to volume key long presses or change how Bluetooth volume syncs with your device.</li>
       </ul>
     </section>
 
     <section>
-      <h2>Dữ liệu tự động gửi đến Google</h2>
-      <p><strong>Google Analytics cho Firebase</strong> giúp nhóm phát triển hiểu tính năng nào được sử dụng và bước nào thường gặp khó khăn. Các sự kiện gồm mở ứng dụng, xem màn hình, bật EQ, chỉnh âm, nhập hoặc xuất cấu hình và kết quả yêu cầu quyền. MachEQ cũng gửi loại đầu ra âm thanh và trạng thái của một số tính năng.</p>
-      <p>Google có thể xử lý thông tin thiết bị, phiên bản ứng dụng và hệ điều hành, mã nhận dạng phiên bản cài đặt, mã quảng cáo nếu có và vị trí gần đúng suy ra từ địa chỉ IP. Thời gian lưu dữ liệu sự kiện và người dùng phụ thuộc vào <a href="https://support.google.com/analytics/answer/7667196?hl=vi">cài đặt lưu giữ của Google Analytics</a>.</p>
-      <p><strong>Firebase Crashlytics</strong> tự động gửi thông tin sự cố để nhóm phát triển tìm và sửa lỗi. Báo cáo có thể gồm loại lỗi, dấu vết thực thi, thông tin thiết bị, phiên bản phần mềm và mã nhận dạng bản cài đặt. Với lỗi trong mã gốc, dịch vụ có thể xử lý tạm thời một phần bộ nhớ tại thời điểm xảy ra lỗi.</p>
-      <p>Theo <a href="https://firebase.google.com/support/privacy">tài liệu về quyền riêng tư của Firebase</a>, Crashlytics lưu dấu vết lỗi, dữ liệu trích xuất và mã nhận dạng liên quan trong 90 ngày trước khi bắt đầu xóa khỏi hệ thống chính và bản sao lưu.</p>
+      <h2>Data sent automatically to Google</h2>
+      <p><strong>Google Analytics for Firebase</strong> helps the development team understand which features people use and where they encounter difficulties. MachEQ reports events such as opening the app, viewing screens, enabling the equalizer, adjusting sound settings, and importing or exporting presets. It also reports the results of permission requests, the type of audio output, and whether certain features are enabled.</p>
+      <p>Google may process device information, app and operating system versions, app installation identifiers, an advertising ID if available, and an approximate location inferred from your IP address. How long Google keeps user and event data depends on the <a href="https://support.google.com/analytics/answer/7667196?hl=en">Google Analytics data retention settings</a>.</p>
+      <p><strong>Firebase Crashlytics</strong> automatically sends crash reports to help the development team identify and fix bugs. Reports may include error types, stack traces, device information, software versions, and installation identifiers. For crashes in native code, Crashlytics may temporarily process a snapshot of part of the app’s memory at the time of the crash.</p>
+      <p>According to <a href="https://firebase.google.com/support/privacy">Firebase’s privacy documentation</a>, Crashlytics keeps stack traces, extracted crash data, and associated identifiers for 90 days before it begins removing them from live systems and backups.</p>
     </section>
 
     <section>
-      <h2>Tệp và báo cáo bạn chọn chia sẻ</h2>
-      <p>MachEQ đọc các tệp cấu hình hoặc bản sao lưu bạn chọn để nhập. Tệp xuất có thể chứa tên thiết bị, tên ứng dụng và các quy tắc bạn đã đặt. Hãy kiểm tra nội dung trước khi chia sẻ. Ứng dụng hoặc dịch vụ bạn chọn làm nơi nhận sẽ xử lý tệp theo chính sách riêng.</p>
-      <p>Khi bật gợi ý báo lỗi, MachEQ có thể lưu tạm bản tóm tắt lỗi gần nhất trên máy để bạn xem trước. Bạn có thể thêm mô tả, mẫu thiết bị hoặc cấu hình xử lý âm thanh và chọn nơi gửi. Tắt gợi ý hoặc bỏ qua báo cáo này không tắt báo cáo tự động của Crashlytics.</p>
+      <h2>Files and reports you choose to share</h2>
+      <p>MachEQ reads the preset or backup files you select for import. Exported files may contain device names, app names, and rules you have set. Review the contents before sharing. The receiving app or service handles the files under its own privacy policy.</p>
+      <p>If you enable crash report prompts, MachEQ may temporarily store a summary of the most recent crash on your device for you to review. You can add a description, your device model, or your audio processing settings and choose where to send the report. Turning off these prompts or dismissing a report does not disable automatic reporting by Crashlytics.</p>
     </section>
 
     <section>
-      <h2>Quản lý và xóa dữ liệu</h2>
-      <p>MachEQ lưu cài đặt, cấu hình âm thanh, danh sách trình phát đã nhận diện và quy tắc áp dụng trên thiết bị. Tùy cài đặt hệ thống, Android có thể sao lưu hoặc chuyển một phần dữ liệu sang thiết bị mới. MachEQ loại trừ cài đặt khởi động, danh sách trình phát đã nhận diện và các liên kết giữa đầu ra với cấu hình khỏi cơ chế sao lưu này.</p>
+      <h2>Managing and deleting your data</h2>
+      <p>MachEQ stores your settings, audio presets, list of recognized players, and rules on your device. Depending on your system settings, Android may back up some of this data or transfer it to a new device. MachEQ excludes startup settings, the list of recognized players, and preset assignments for audio outputs from these backups and transfers.</p>
       <ul>
-        <li>Để thu hồi quyền ghi âm, Bluetooth hoặc hiển thị thông báo, mở <strong>Cài đặt Android → Ứng dụng → MachEQ</strong>. Quản lý quyền truy cập thông báo trong phần quyền truy cập đặc biệt của Android.</li>
-        <li>Tắt tính năng nâng cao có thể vẫn để lại quyền đã cấp. Hãy kiểm tra và thu hồi riêng quyền DUMP hoặc quyền nhấn giữ phím âm lượng bằng Shizuku hoặc ADB nếu cần.</li>
-        <li>Để xóa dữ liệu riêng trên máy, chọn <strong>Xóa bộ nhớ</strong> trong thông tin ứng dụng hoặc gỡ cài đặt MachEQ. Bạn cần xóa riêng tệp đã xuất và bản sao lưu ở nơi lưu trữ. Thao tác trên máy không xóa dữ liệu đã gửi cho Google hoặc người nhận khác.</li>
+        <li>To revoke audio recording, Bluetooth, or notification display permissions, go to <strong>Android Settings → Apps → MachEQ</strong>. You can manage notification access separately under Special app access in Android settings.</li>
+        <li>Permissions may remain active after you turn off an advanced feature. If needed, use Shizuku or ADB to review and separately revoke the DUMP permission or permission to respond to volume key long presses.</li>
+        <li>To delete the app’s private data from your device, select <strong>Clear storage</strong> on the app info screen or uninstall MachEQ. Delete exported files and backups separately wherever you saved them. Deleting local data does not erase data already sent to Google or other recipients.</li>
       </ul>
     </section>
 
     <section>
-      <h2>Liên hệ và thay đổi chính sách</h2>
-      <p>Nếu có câu hỏi hoặc muốn yêu cầu truy cập, sửa hay xóa dữ liệu, hãy liên hệ với nhà phát triển qua mục Hỗ trợ ứng dụng trên <a href="https://play.google.com/store/apps/details?id=bee.mach.katarina.mach.eq&amp;hl=vi">trang MachEQ trên Google Play</a>. Vui lòng nêu loại dữ liệu và thời điểm liên quan để hỗ trợ việc tra cứu.</p>
-      <p>Khi cách xử lý dữ liệu thay đổi, chính sách mới sẽ được đăng tại trang này cùng ngày cập nhật ở đầu trang.</p>
+      <h2>Contact and policy changes</h2>
+      <p>If you have questions or would like to request access to, correction of, or deletion of your data, contact the developer through the App support section of the <a href="https://play.google.com/store/apps/details?id=bee.mach.katarina.mach.eq&amp;hl=en">MachEQ listing on Google Play</a>. Please specify the type of data and the relevant time period to help us locate it.</p>
+      <p>When our data practices change, we will publish the revised policy on this page and update the date at the top.</p>
     </section>
   </main>
 </body>
