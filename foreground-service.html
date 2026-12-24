@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Foreground service demo · MachEQ</title>
+<style>
+:root {color-scheme:dark}
+body {margin:0;background:radial-gradient(ellipse at top right,#10395c,transparent 70%),#081324;color:#bed2e8;font:1rem/1.55 system-ui,sans-serif}
+main {min-height:100svh;display:flex;align-items:center;justify-content:center;gap:clamp(2rem,6vw,6rem);padding:1.5rem;box-sizing:border-box}
+section {max-width:24rem}
+h1 {color:#f4f8ff;font-size:clamp(1.8rem,4vw,3rem);line-height:1.1;letter-spacing:-.035em;margin:.4em 0}
+strong,a {color:#99ecff}
+video {display:block;width:min(90vw,37svh,24rem);height:auto;border-radius:18px;outline:1px solid #bed2e833;background:#081324}
+@media(max-width:720px){main {flex-direction:column;gap:1rem;text-align:center}p {margin:.5rem 0}video {width:min(86vw,30svh)}}
+</style>
+</head>
+<body>
+<main>
+<section>
+<strong>MachEQ 1.0.0</strong>
+<h1>Foreground service demo</h1>
+<p>Turning on EQ starts the service. While YouTube Music plays pink noise, the MachEQ notification shows that EQ is active. Turning off EQ stops the service and removes the notification.</p>
+<p>36 seconds · Silent screen recording · Android 17 emulator</p>
+<a href="foreground-service.mp4">Open MP4 directly</a>
+</section>
+<video controls playsinline preload="auto" width="864" height="1928" aria-label="MachEQ foreground service demonstration" src="foreground-service.mp4"></video>
+</main>
+</body>
+</html>
