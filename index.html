@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tìm hiểu cách MachEQ xử lý âm thanh, sử dụng quyền Android, gửi dữ liệu chẩn đoán và cách bạn quản lý dữ liệu của mình.">
+  <title>Chính sách quyền riêng tư · MachEQ</title>
+  <style>
+    :root { color-scheme: dark; --sky: #99ecff; --rim: #bed2e833; }
+    body {
+      margin: 0; background: radial-gradient(ellipse 70rem 40rem at 80% 0, #10395c, transparent), #081324;
+      color: #bed2e8; font: 1.05rem/1.7 system-ui, sans-serif;
+    }
+    main { max-width: 45rem; margin: auto; padding: clamp(1rem, 5vw, 4rem) 1.25rem 4rem; }
+    h1, h2, strong { color: #f4f8ff; line-height: 1.3; }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); letter-spacing: -.035em; margin: .6em 0 .25em; }
+    h2 { font-size: 1.4rem; margin: 0 0 .6em; }
+    .brand { display: flex; align-items: center; gap: .6rem; color: var(--sky); font-weight: 750; font-size: 1.35rem; }
+    .summary { padding: 1.2rem; border-radius: 20px; border: 1px solid var(--rim); background: #99ecff0d; color: #f4f8ff; }
+    section { padding: 1.6rem 0; }
+    section + section { border-top: 1px solid var(--rim); }
+    p { margin: .8em 0 0; }
+    ul { padding-left: 1.3em; margin-bottom: 0; }
+    li + li { margin-top: .85em; }
+    a, li::marker { color: var(--sky); }
+    a { text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    @media print {
+      :root { color-scheme: light; --sky: #104b65; --rim: #bbb; }
+      body, .summary, strong, h1, h2 { background: white; color: black; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true">
+          <path d="M3 13v6 M10 7v18 M17 3v26 M24 10v12 M31 13v6" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        MachEQ
+      </div>
+      <h1>Chính sách quyền riêng tư</h1>
+      <small>Cập nhật ngày <time datetime="2026-12-24">24 tháng 12 năm 2026</time></small>
+      <p class="summary">MachEQ xử lý âm thanh ngay trên thiết bị Android của bạn. Ứng dụng không mở micrô, lưu bản ghi hay gửi âm thanh đến máy chủ. MachEQ sử dụng Firebase của Google để thống kê cách dùng tính năng và tự động báo cáo sự cố.</p>
+    </header>
+
+    <section>
+      <h2>Âm thanh và quyền ghi âm</h2>
+      <p>MachEQ điều chỉnh âm thanh và âm lượng của các phiên phát nhạc. Để hiển thị phổ âm thanh và hiệu ứng hình ảnh, Android yêu cầu quyền ghi âm. MachEQ dùng quyền này để phân tích tín hiệu đang phát trong thời gian thực.</p>
+      <p>Khi bạn bật EQ toàn hệ thống hoặc chế độ dự phòng tự động, MachEQ có thể phân tích âm thanh đầu ra tổng hợp của nhiều ứng dụng nếu không lấy được tín hiệu riêng từ trình phát. Bạn có thể từ chối quyền ghi âm và vẫn dùng bộ chỉnh âm.</p>
+    </section>
+
+    <section>
+      <h2>Các quyền và tính năng tùy chọn</h2>
+      <ul>
+        <li><strong>Thiết bị Bluetooth.</strong> MachEQ có thể đọc tên, địa chỉ thiết bị và bộ mã hóa âm thanh để nhận diện tai nghe, hiển thị thông tin kết nối và áp dụng cấu hình âm thanh bạn đã gán.</li>
+        <li><strong>Trình phát và quyền truy cập thông báo.</strong> MachEQ dùng tên ứng dụng, mã gói và thông tin phiên phát để nhận diện trình phát và áp dụng quy tắc riêng. Khi được cấp quyền truy cập thông báo, ứng dụng có thể xem các phiên đa phương tiện đang hoạt động, nhận biết khi đổi bài qua mã hoặc tên bài hát và điều khiển phát nhạc.</li>
+        <li><strong>Hoạt động nền.</strong> MachEQ có thể chạy dịch vụ nền có thông báo để duy trì EQ và khởi động lại tính năng theo dõi trình phát sau khi thiết bị khởi động. Quyền hiển thị thông báo điều khiển tách biệt với quyền truy cập thông báo của các ứng dụng khác.</li>
+        <li><strong>Quyền nâng cao.</strong> Nếu bạn cấp quyền DUMP hoặc cho phép sử dụng Shizuku, MachEQ có thể đọc trạng thái âm thanh hệ thống để tìm các phiên phát mà trình phát không công bố. Theo lựa chọn của bạn, Shizuku còn có thể giúp cấp quyền điều khiển bằng cách nhấn giữ phím âm lượng hoặc thay đổi đồng bộ âm lượng Bluetooth.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Dữ liệu tự động gửi đến Google</h2>
+      <p><strong>Google Analytics cho Firebase</strong> giúp nhóm phát triển hiểu tính năng nào được sử dụng và bước nào thường gặp khó khăn. Các sự kiện gồm mở ứng dụng, xem màn hình, bật EQ, chỉnh âm, nhập hoặc xuất cấu hình và kết quả yêu cầu quyền. MachEQ cũng gửi loại đầu ra âm thanh và trạng thái của một số tính năng.</p>
+      <p>Google có thể xử lý thông tin thiết bị, phiên bản ứng dụng và hệ điều hành, mã nhận dạng phiên bản cài đặt, mã quảng cáo nếu có và vị trí gần đúng suy ra từ địa chỉ IP. Thời gian lưu dữ liệu sự kiện và người dùng phụ thuộc vào <a href="https://support.google.com/analytics/answer/7667196?hl=vi">cài đặt lưu giữ của Google Analytics</a>.</p>
+      <p><strong>Firebase Crashlytics</strong> tự động gửi thông tin sự cố để nhóm phát triển tìm và sửa lỗi. Báo cáo có thể gồm loại lỗi, dấu vết thực thi, thông tin thiết bị, phiên bản phần mềm và mã nhận dạng bản cài đặt. Với lỗi trong mã gốc, dịch vụ có thể xử lý tạm thời một phần bộ nhớ tại thời điểm xảy ra lỗi.</p>
+      <p>Theo <a href="https://firebase.google.com/support/privacy">tài liệu về quyền riêng tư của Firebase</a>, Crashlytics lưu dấu vết lỗi, dữ liệu trích xuất và mã nhận dạng liên quan trong 90 ngày trước khi bắt đầu xóa khỏi hệ thống chính và bản sao lưu.</p>
+    </section>
+
+    <section>
+      <h2>Tệp và báo cáo bạn chọn chia sẻ</h2>
+      <p>MachEQ đọc các tệp cấu hình hoặc bản sao lưu bạn chọn để nhập. Tệp xuất có thể chứa tên thiết bị, tên ứng dụng và các quy tắc bạn đã đặt. Hãy kiểm tra nội dung trước khi chia sẻ. Ứng dụng hoặc dịch vụ bạn chọn làm nơi nhận sẽ xử lý tệp theo chính sách riêng.</p>
+      <p>Khi bật gợi ý báo lỗi, MachEQ có thể lưu tạm bản tóm tắt lỗi gần nhất trên máy để bạn xem trước. Bạn có thể thêm mô tả, mẫu thiết bị hoặc cấu hình xử lý âm thanh và chọn nơi gửi. Tắt gợi ý hoặc bỏ qua báo cáo này không tắt báo cáo tự động của Crashlytics.</p>
+    </section>
+
+    <section>
+      <h2>Quản lý và xóa dữ liệu</h2>
+      <p>MachEQ lưu cài đặt, cấu hình âm thanh, danh sách trình phát đã nhận diện và quy tắc áp dụng trên thiết bị. Tùy cài đặt hệ thống, Android có thể sao lưu hoặc chuyển một phần dữ liệu sang thiết bị mới. MachEQ loại trừ cài đặt khởi động, danh sách trình phát đã nhận diện và các liên kết giữa đầu ra với cấu hình khỏi cơ chế sao lưu này.</p>
+      <ul>
+        <li>Để thu hồi quyền ghi âm, Bluetooth hoặc hiển thị thông báo, mở <strong>Cài đặt Android → Ứng dụng → MachEQ</strong>. Quản lý quyền truy cập thông báo trong phần quyền truy cập đặc biệt của Android.</li>
+        <li>Tắt tính năng nâng cao có thể vẫn để lại quyền đã cấp. Hãy kiểm tra và thu hồi riêng quyền DUMP hoặc quyền nhấn giữ phím âm lượng bằng Shizuku hoặc ADB nếu cần.</li>
+        <li>Để xóa dữ liệu riêng trên máy, chọn <strong>Xóa bộ nhớ</strong> trong thông tin ứng dụng hoặc gỡ cài đặt MachEQ. Bạn cần xóa riêng tệp đã xuất và bản sao lưu ở nơi lưu trữ. Thao tác trên máy không xóa dữ liệu đã gửi cho Google hoặc người nhận khác.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Liên hệ và thay đổi chính sách</h2>
+      <p>Nếu có câu hỏi hoặc muốn yêu cầu truy cập, sửa hay xóa dữ liệu, hãy liên hệ với nhà phát triển qua mục Hỗ trợ ứng dụng trên <a href="https://play.google.com/store/apps/details?id=bee.mach.katarina.mach.eq&amp;hl=vi">trang MachEQ trên Google Play</a>. Vui lòng nêu loại dữ liệu và thời điểm liên quan để hỗ trợ việc tra cứu.</p>
+      <p>Khi cách xử lý dữ liệu thay đổi, chính sách mới sẽ được đăng tại trang này cùng ngày cập nhật ở đầu trang.</p>
+    </section>
+  </main>
+</body>
+</html>
